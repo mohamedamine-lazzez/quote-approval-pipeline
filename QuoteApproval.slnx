@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/QuoteApproval.Api/QuoteApproval.Api.csproj" />
+    <Project Path="src/QuoteApproval.Core/QuoteApproval.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/QuoteApproval.Tests/QuoteApproval.Tests.csproj" />
+  </Folder>
+</Solution>
